@@ -12,10 +12,6 @@ Create a post-quantum wallet on BSC and send native BNB with an ERC-4337 UserOpe
 
 ![BSC ERC-4337 post-quantum wallet architecture](assets/pq-wallet-flow.svg)
 
-## Demo video
-
-[Watch the PQC wallet demo (Mandarin, MP4)](assets/BSC-PQC-Wallet-Demo-zh.mp4)
-
 ## Component requirements
 
 1. **PQC wallet.** Use the demo as a reference for PQ key management and UserOperation signing. Adapt the factory and account contracts to your project's needs.
