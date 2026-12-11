@@ -1,10 +1,8 @@
-
-https://github.com/user-attachments/assets/b191aab2-993d-4770-8a0f-d9b3faf721a1
-
-
 # BSC ERC-4337 Post-Quantum Wallet Demo
 
 Create a post-quantum wallet on BSC and send native BNB with an ERC-4337 UserOperation. The demo supports ML-DSA-44 and SLH-DSA-SHA2-128s.
+
+[Watch the wallet demo (MP4)](assets/BSC-PQC-Wallet-Demo.mp4)
 
 ## Overall architecture
 
