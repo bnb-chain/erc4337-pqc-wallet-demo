@@ -50,7 +50,7 @@
   <text x="450.0" y="423" text-anchor="middle" font-size="13">Creates account</text>
   <rect x="555" y="375" width="305" height="60" rx="8" fill="#edf5fc" stroke="#c5d9e9"/>
   <text x="707.5" y="394" text-anchor="middle" font-size="17" font-weight="600">BSC signature precompiles</text>
-  <text x="707.5" y="414" text-anchor="middle" font-size="12">ML-DSA-44 (0x71)</text>
+  <text x="707.5" y="414" text-anchor="middle" font-size="12">ML-DSA-65 (0x71)</text>
   <text x="707.5" y="429" text-anchor="middle" font-size="12">SLH-DSA-SHA2-128s (0x72)</text>
   <path d="M450 325 V365" fill="none" stroke="#91adc3" stroke-width="1.6" marker-end="url(#pq-system-arrow)"/>
   <text x="458" y="345" font-size="10">via<tspan x="458" dy="13">SenderCreator</tspan></text>
