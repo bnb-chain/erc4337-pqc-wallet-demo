@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/6b0e9acf-5498-42e6-8b6c-7b92c5011dab
+https://github.com/user-attachments/assets/c1b937b4-94f3-4726-9519-ee321fb1b34e
 
 # BSC ERC-4337 Post-Quantum Wallet Demo
 
