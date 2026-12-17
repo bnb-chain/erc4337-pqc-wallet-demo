@@ -6,16 +6,16 @@ import {IEntryPoint} from "@account-abstraction/contracts/interfaces/IEntryPoint
 import {PackedUserOperation} from "@account-abstraction/contracts/interfaces/PackedUserOperation.sol";
 
 enum PQAlgorithm {
-    MLDSA44,
+    MLDSA65,
     SLHDSASHA2128s
 }
 
 contract PQAccount is IAccount {
     uint256 private constant SIG_VALIDATION_FAILED = 1;
 
-    address private constant ML_DSA_44_PRECOMPILE = address(0x71);
-    uint256 private constant ML_DSA_44_PUBLIC_KEY_LENGTH = 1312;
-    uint256 private constant ML_DSA_44_SIGNATURE_LENGTH = 2420;
+    address private constant ML_DSA_65_PRECOMPILE = address(0x71);
+    uint256 private constant ML_DSA_65_PUBLIC_KEY_LENGTH = 1952;
+    uint256 private constant ML_DSA_65_SIGNATURE_LENGTH = 3309;
 
     address private constant SLH_DSA_SHA2_128S_PRECOMPILE = address(0x72);
     uint256 private constant SLH_DSA_SHA2_128S_PUBLIC_KEY_LENGTH = 32;
@@ -60,15 +60,15 @@ contract PQAccount is IAccount {
     }
 
     function _verify(bytes calldata signatureData, bytes32 userOpHash) private view returns (bool) {
-        bool mlDsa = algorithm == PQAlgorithm.MLDSA44;
-        uint256 publicKeyLength = mlDsa ? ML_DSA_44_PUBLIC_KEY_LENGTH : SLH_DSA_SHA2_128S_PUBLIC_KEY_LENGTH;
-        uint256 signatureLength = mlDsa ? ML_DSA_44_SIGNATURE_LENGTH : SLH_DSA_SHA2_128S_SIGNATURE_LENGTH;
+        bool mlDsa = algorithm == PQAlgorithm.MLDSA65;
+        uint256 publicKeyLength = mlDsa ? ML_DSA_65_PUBLIC_KEY_LENGTH : SLH_DSA_SHA2_128S_PUBLIC_KEY_LENGTH;
+        uint256 signatureLength = mlDsa ? ML_DSA_65_SIGNATURE_LENGTH : SLH_DSA_SHA2_128S_SIGNATURE_LENGTH;
         if (signatureData.length != publicKeyLength + signatureLength) return false;
 
         bytes calldata publicKey = signatureData[:publicKeyLength];
         if (keccak256(publicKey) != ownerKeyHash) return false;
 
-        address verifier = mlDsa ? ML_DSA_44_PRECOMPILE : SLH_DSA_SHA2_128S_PRECOMPILE;
+        address verifier = mlDsa ? ML_DSA_65_PRECOMPILE : SLH_DSA_SHA2_128S_PRECOMPILE;
         (bool success, bytes memory result) =
             verifier.staticcall(abi.encodePacked(publicKey, userOpHash, signatureData[publicKeyLength:]));
         return success && result.length == 32 && abi.decode(result, (uint256)) == 1;

@@ -9,7 +9,7 @@ If the bundler traces validation, configure its tracer to recognize BSC precompi
 ```sh
 export ENTRY_POINT_ADDRESS FACTORY_ADDRESS
 npm ci --prefix wallet
-npm run demo --prefix wallet -- ml-dsa-44
+npm run demo --prefix wallet -- ml-dsa-65
 npm run demo --prefix wallet -- slh-dsa-sha2-128s
 ```
 

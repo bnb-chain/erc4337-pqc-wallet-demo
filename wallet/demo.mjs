@@ -136,7 +136,7 @@ async function run(algorithm, signer) {
 }
 
 try {
-  const algorithm = process.argv[2] ?? "ml-dsa-44";
+  const algorithm = process.argv[2] ?? "ml-dsa-65";
   const signer = generatePQSigner(algorithm);
   try {
     await run(algorithm, signer);
