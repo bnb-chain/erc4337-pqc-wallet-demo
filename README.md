@@ -27,7 +27,7 @@ Tested on BSC Chapel (chain ID `97`) on 2026-12-21 after [Hooke activation](http
 
 | Component | Endpoint or address |
 | --- | --- |
-| Bundler | [MegaFuel testnet bundler](https://bsc-megafuel-testnet.nodereal.io/4337/bundler) |
+| Bundler | [https://bsc-megafuel-testnet.nodereal.io/4337/bundler](https://bsc-megafuel-testnet.nodereal.io/4337/bundler) |
 | EntryPoint v0.8 | [`0x4337084D9E255Ff0702461CF8895CE9E3b5Ff108`](https://testnet.bscscan.com/address/0x4337084D9E255Ff0702461CF8895CE9E3b5Ff108) |
 | Demo PQAccountFactory | [`0x51d506c602073A811c1408870837e2092CE1ad1F`](https://testnet.bscscan.com/address/0x51d506c602073A811c1408870837e2092CE1ad1F) |
 
